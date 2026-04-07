@@ -1,0 +1,33 @@
+c:/xampp1/htdocs/Ikigai/
+├── .hintrc
+├── admin/
+│   ├── includes/
+│   │   ├── footer.php
+│   │   └── header.php
+│   ├── index.php
+│   ├── login.php
+│   ├── logout.php
+│   ├── offices.php
+│   ├── requests.php
+│   └── tenants.php
+├── assets/
+│   ├── css/
+│   │   ├── admin.css
+│   │   ├── components.css
+│   │   ├── global.css
+│   │   └── variable.css
+│   ├── images/
+│   └── js/
+│       └── main.js
+├── config/
+│   └── database.php
+├── ikigai.sql
+├── includes/
+│   ├── auth_check.php
+│   ├── footer.php
+│   └── header.php
+├── index.php
+├── listings.php
+├── office.php
+├── process-tour.php
+└── Tenant/
